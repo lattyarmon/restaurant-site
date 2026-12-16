@@ -60,13 +60,11 @@
             color: #2c2520;
             line-height: 1.75;
         }
-        /* Custom subtle pattern for hero background */
         .hero-pattern {
             background-color: #1f1a16;
             background-image: radial-gradient(rgba(229, 159, 18, 0.15) 1px, transparent 1px);
             background-size: 24px 24px;
         }
-        /* Smooth transitions */
         .card-hover {
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
@@ -115,10 +113,9 @@
 
     <!-- Hero Banner Section -->
     <header class="relative hero-pattern text-cream-50 overflow-hidden">
-        <!-- Decorative Overlay Image -->
         <div class="absolute inset-0 opacity-30">
             <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=1600&q=80" 
-                 onerror="this.src='https://placehold.co/1600x800/2c2520/f5b82e?text=Shwe+Family+Burmese+Cuisine'" 
+                 onerror="this.src='https://placehold.co/1600x800/2c2520/f5b82e?text=Lat+Yar+Mon+Burmese+Cuisine'" 
                  alt="မြန်မာထမင်းဟင်းလျာများ" 
                  class="w-full h-full object-cover">
         </div>
@@ -145,16 +142,10 @@
                         <i class="fa-solid fa-utensils mr-2.5"></i>
                         ယနေ့ ဟင်းလျာများကြည့်ရန်
                     </a>
-                    
                 </div>
             </div>
-            <!-- Status message area -->
-            <div id="upload-feedback" class="hidden mt-3 text-sm text-green-700 bg-green-50 border border-green-200 rounded-xl px-4 py-2.5 flex items-center justify-between">
-                <span id="upload-feedback-text"></span>
-                <button onclick="this.parentElement.classList.add('hidden')" class="text-green-800 hover:text-green-950 font-bold ml-4">&times;</button>
-            </div>
         </div>
-    </section>
+    </header>
 
     <!-- Photo & Video Gallery Showcase Section -->
     <section id="gallery" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
@@ -179,7 +170,7 @@
 
         <!-- Gallery Grid -->
         <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Video Showcase Card 1 (Built-in Interactive Animated Cooking Story Preview) -->
+            <!-- Video Showcase Card 1 -->
             <div class="gallery-item video-item bg-white rounded-2xl overflow-hidden border border-cream-200 shadow-sm card-hover flex flex-col">
                 <div class="relative aspect-video bg-charcoal-900 group cursor-pointer overflow-hidden" onclick="openVideoModal('မနက်ခင်း ဟင်းအိုးကြီးများ ပြင်ဆင်ချက်ပြုတ်နေပုံ', 'sample1')">
                     <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" 
@@ -339,7 +330,7 @@
                         <li class="flex items-center"><i class="fa-solid fa-check-circle text-warmgold-400 mr-2.5"></i> အသားဟင်း (၁) မျိုး + အရံဟင်း (၂) မျိုး + ငပိရည်တို့စရာ အစုံ</li>
                         <li class="flex items-center"><i class="fa-solid fa-check-circle text-warmgold-400 mr-2.5"></i> ကြိုတင် (၁) ရက်အလို ဖုန်းဆက်မှာယူနိုင်ပါသည်</li>
                     </ul>
-                    <a href="tel:09123456789" class="inline-flex items-center px-6 py-3 rounded-xl bg-warmgold-500 hover:bg-warmgold-400 text-charcoal-900 font-bold text-sm transition shadow-md">
+                    <a href="tel:09440228368" class="inline-flex items-center px-6 py-3 rounded-xl bg-warmgold-500 hover:bg-warmgold-400 text-charcoal-900 font-bold text-sm transition shadow-md">
                         <i class="fa-solid fa-phone-volume mr-2"></i> ဖုန်းဖြင့် ဆက်သွယ်မှာယူရန် (09-440228368)
                     </a>
                 </div>
@@ -402,8 +393,7 @@
                         </li>
                         <li class="flex items-center">
                             <i class="fa-solid fa-phone text-terracotta-500 mr-3"></i>
-                            <span>09-440228368၊ 
-09-796408164</span>
+                            <span>09-440228368၊ 09-796408164</span>
                         </li>
                         <li class="flex items-center">
                             <i class="fa-solid fa-clock text-terracotta-500 mr-3"></i>
@@ -415,16 +405,16 @@
                 <div>
                     <h4 class="font-bold text-white mb-4">အမြန်လင့်ခ်များ</h4>
                     <div class="flex flex-col space-y-2 text-sm text-cream-200/80">
-                        <a href="#upload-demo" class="hover:text-warmgold-400 transition">• ပုံနှင့် ဗီဒီယို စမ်းတင်ကြည့်ရန်</a>
                         <a href="#gallery" class="hover:text-warmgold-400 transition">• ဟင်းလျာ ဓာတ်ပုံ/ဗီဒီယိုများ</a>
                         <a href="#menu" class="hover:text-warmgold-400 transition">• နေ့စဉ် မီနူးနှင့် ဈေးနှုန်းများ</a>
                         <a href="#special" class="hover:text-warmgold-400 transition">• ရုံးချိုင့်နှင့် အထူးအော်ဒါ</a>
+                        <a href="https://www.tiktok.com/@suhtet12?_r=1&_t=ZS-9CGccUTz2pB" target="_blank" rel="noopener" class="hover:text-warmgold-400 transition">• TikTok ဗီဒီယိုများ ကြည့်ရန်</a>
                     </div>
                 </div>
             </div>
 
             <div class="pt-6 text-center text-xs text-cream-200/50">
-                &copy; 2026 လက်ရာမွန် မြန်မာထမင်းဆိုင် (Latt Yar Mon Burmese Restaurant).  Website ဖြစ်ပါသည်။
+                &copy; 2026 လက်ရာမွန် မြန်မာထမင်းဆိုင် (Latt Yar Mon Burmese Restaurant). Website ဖြစ်ပါသည်။
             </div>
         </div>
     </footer>
@@ -456,7 +446,8 @@
             <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
                 <p class="text-center text-charcoal-800/60 text-sm py-10">ဟင်းလျာများ မရွေးချယ်ရသေးပါ။ မီနူးထဲမှ နှစ်သက်ရာ ဟင်းလျာများကို ထည့်သွင်းနိုင်ပါသည်။</p>
             </div>
-<div class="p-6 border-t border-cream-200 bg-cream-50">
+
+            <div class="p-6 border-t border-cream-200 bg-cream-50">
                 <!-- Customer Info Inputs -->
                 <div class="space-y-2.5 mb-4">
                     <input id="customer-name" type="text" placeholder="မှာယူသူ အမည်"
@@ -481,274 +472,78 @@
                 <!-- Viber & TikTok Order Links -->
                 <div class="grid grid-cols-2 gap-2.5 mt-3">
                     <a href="viber://chat?number=959440228368" target="_blank" rel="noopener"
+                       onclick="copyOrderSummary(true)"
                        class="w-full py-2.5 px-3 rounded-xl bg-purple-700 hover:bg-purple-800 text-white font-semibold text-xs sm:text-sm transition shadow-sm flex items-center justify-center">
                         <i class="fa-brands fa-viber mr-1.5 text-base"></i> Viber ဖြင့်မှာရန်
                     </a>
                     <a href="https://www.tiktok.com/@suhtet12?_r=1&_t=ZS-9CGccUTz2pB" target="_blank" rel="noopener"
+                       onclick="copyOrderSummary(true)"
                        class="w-full py-2.5 px-3 rounded-xl bg-charcoal-900 hover:bg-black text-white font-semibold text-xs sm:text-sm transition shadow-sm flex items-center justify-center">
                         <i class="fa-brands fa-tiktok mr-1.5 text-base"></i> TikTok သို့သွားရန်
-                    </a>
-                </div>
-            </div>
-            <div class="p-6 border-t border-cream-200 bg-cream-50">
-                <div class="flex justify-between items-center font-bold text-lg text-charcoal-900 mb-4">
-                    <span>စုစုပေါင်း ကျသင့်ငွေ</span>
-                    <span id="cart-total" class="text-terracotta-600">၀ ကျပ်</span>
-                </div>
-                <button onclick="copyOrderSummary()" class="w-full py-3.5 rounded-xl bg-terracotta-600 hover:bg-terracotta-700 text-white font-bold text-sm transition shadow-md flex items-center justify-center">
-                    <i class="fa-regular fa-copy mr-2"></i> အော်ဒါစာရင်း Copy ကူးပြီး Messenger/Viber ပို့ရန်
-                </button>
-                <p id="copy-toast" class="hidden text-center text-xs text-green-700 font-medium mt-2.5">
-                    <i class="fa-solid fa-check-circle mr-1"></i> စာရင်းကို Copy ကူးပြီးပါပြီ! ဆိုင်ရဲ့ Chat ထဲ Paste လုပ်ပြီး ပို့နိုင်ပါပြီ။
-                </p>
-           
                     </a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- JavaScript Logic -->
     <script>
-        // Sample Burmese Menu Data
-        const menuData = [
-            {
-                id: 1,
-                name: "ကြက်သား အာလူးဆီပြန်",
-                category: "meat",
-                price: 1500,
-                desc: "ကြက်သားကို အာလူးနူးအိအိ၊ ကြက်သွန်ဖြူနီ ဆီပြန်မွှေးမွှေးဖြင့် ချက်ပြုတ်ထားပါသည်။",
-                badge: "လူကြိုက်များ"
-            },
-            {
-                id: 2,
-                name: " အမဲသားနှပ်  (အချိုချက်)",
-                category: "meat",
-                price: 4500,
-                desc: "အမဲသား နူးအိအိကို အရသာစိမ့်ဝင်အောင် ချက်ထားသည်။",
-                badge: "အထူးလက်ရာ"
-            },
-            {
-                id: 3,
-                name: "ဆိတ်သားနှပ် မဆလာမွှေး",
-                category: "meat",
-                price: 6000,
-                desc: "အညှီအနံ့ကင်းစင်အောင် သန့်စင်ပြီး အိမ်လုပ်မဆလာမွှေးမွှေးဖြင့် နှပ်ထားသော ဆိတ်သားဟင်း။",
-                badge: ""
-            },
-            {
-                id: 4,
-                name: "ရေချိုပုစွန်ထုပ် ဆီပြန်ဟင်း",
-                category: "seafood",
-                price: 6500,
-                desc: "လတ်ဆတ်သော ပုစွန်ထုပ်ကြီးများကို ခရမ်းချဉ်သီးအနှစ်ဖြင့် ဆီပြန်ချက်ထားပါသည်။",
-                badge: "လူကြိုက်များ"
-            },
-            {
-                id: 5,
-                name: "ငါးကြင်းဖြူ ခရမ်းချဉ်သီးချက်",
-                category: "seafood",
-                price: 4000,
-                desc: "ငါးကြင်းဖြူအသားလွှာကို နံနံပင်၊ ငရုတ်သီးစိမ်းအုပ်ပြီး ချဉ်ဖြုံးဖြုံးအရသာ ချက်ထားသည်။",
-                badge: ""
-            },
-            {
-                id: 6,
-                name: "ငါးဖယ်ဆုပ် ခရမ်းချဉ်သီးချက်",
-                category: "seafood",
-                price: 4000,
-                desc: "ငါးဖယ်ခြစ်စစ်စစ်ကို ကြော်ပြီး ခရမ်းချဉ်သီးအနှစ်ဖြင့် ပြန်လည်ချက်ပြုတ်ထားပါသည်။",
-                badge: ""
-            },
-            {
-                id: 7,
-                name: "ချဉ်ပေါင်ရွက် မျှစ်ကြော်",
-                category: "side",
-                price: 2000,
-                desc: "ချဉ်ပေါင်ရွက်၊ မျှစ်နုနုနှင့် ပုစွန်ခြောက်နိုင်နိုင်ထည့်ကြော်ထားသော မြန်မာ့အကြိုက် အရံဟင်း။",
-                badge: "အရံဟင်း"
-            },
-            {
-                id: 8,
-                name: "ကန်စွန်းရွက် ခရုဆီကြော်",
-                category: "side",
-                price: 2000,
-                desc: "လတ်ဆတ်သော ကန်စွန်းရွက်ညွန့်လေးများကို ကြက်သွန်ဖြူဓားပြားရိုက်ဖြင့် စိမ်းစိမ်းလေးကြော်ထားသည်။",
-                badge: ""
-            }
+        const menuItems = [
+            { id: 1, name: 'ကြက်သား အာလူးဆီပြန်', category: 'meat', price: 1500, desc: 'ကြက်သားကို အရသာနယ်ပြီး ကြက်သွန်ဖြူနီ ဆီပြန်မွှေးမွှေးဖြင့် ချက်ပြုတ်ထားပါသည်။', tag: 'ရောင်းအားကောင်း' },
+            { id: 2, name: 'အမဲသားနပ် (အချိုချက်)', category: 'meat', price: 4500, desc: 'အမဲသား နူးအိအိကို အရသာစိမ့်ဝင်အောင် ချက်ထားပါသည်။', tag: 'အထူးဟင်း' },
+            { id: 3, name: 'ဆိတ်သားနပ် မဆလာမွှေး', category: 'meat', price: 6000, desc: 'ဆည့်နံ့ကင်းအောင် သန့်စင်ပြီး သီဟိုဠ်မဆလာမွှေးမွှေးဖြင့် နပ်ထားသော ဟင်းလျာ။', tag: 'အထူးဟင်း' },
+            { id: 4, name: 'ရေချိုပုစွန်ထုပ် ဆီပြန်ဟင်း', category: 'seafood', price: 6500, desc: 'လတ်ဆတ်သော ပုစွန်ထုပ်ကြီးများကို ငရုတ်သီးအနှစ်ဖြင့် ဆီပြန်ချက်ထားပါသည်။', tag: 'ရောင်းအားကောင်း' },
+            { id: 5, name: 'ငါးကြင်းဖြူ ခရမ်းချဉ်သီးချက်', category: 'seafood', price: 4000, desc: 'ငါးကြင်းဖြူအသားလွှာကို နှမ်းဖတ်/ခရမ်းချဉ်သီးနဲ့ ချဉ်ငံစပ် ချက်ထားသည်။', tag: 'အိမ်ချက်လက်ရာ' },
+            { id: 6, name: 'ငါးဖယ်ဆုပ် ခရမ်းချဉ်သီးချက်', category: 'seafood', price: 4000, desc: 'ငါးဖယ်ခြစ်စစ်စစ်ကို ကြော်ပြီး ခရမ်းချဉ်သီးအနှစ်ဖြင့် ပြန်လည်ချက်ပြုတ်ထားသည်။', tag: 'အိမ်ချက်လက်ရာ' },
+            { id: 7, name: 'ကန်စွန်းရွက် ခရုဆီကြော်', category: 'side', price: 1500, desc: 'လတ်ဆတ်သော ကန်စွန်းရွက်ကို ကြက်သွန်ဖြူ၊ ခရုဆီတို့ဖြင့် ကြော်ထားသည်။', tag: 'အရံဟင်း' },
+            { id: 8, name: 'ငပိရည်ကျိုနှင့် တို့စရာစုံ', category: 'side', price: 1000, desc: 'ငါးပိရည်ကျိုမွှေးမွှေးနှင့် ရာသီပေါ် တို့စရာ၊ သရက်သီးသနပ် ပါဝင်သည်။', tag: 'ထမင်းဝိုင်းတွဲဖက်' }
         ];
 
         let cart = [];
 
-        // Render Menu Items
-        function renderMenu(filterCat = 'all') {
-            const grid = document.getElementById('menu-grid');
-            grid.innerHTML = '';
-
-            const filtered = filterCat === 'all' 
-                ? menuData 
-                : menuData.filter(item => item.category === filterCat);
-
-            filtered.forEach(item => {
-                const badgeHTML = item.badge 
-                    ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-warmgold-100 text-warmgold-600 ml-2">${item.badge}</span>` 
-                    : '';
-
-                const card = document.createElement('div');
-                card.className = 'bg-white rounded-2xl p-5 border border-cream-200 shadow-xs hover:shadow-md transition flex flex-col justify-between';
-                card.innerHTML = `
-                    <div>
-                        <div class="flex justify-between items-start gap-2">
-                            <h3 class="font-bold text-charcoal-900 text-base sm:text-lg">
-                                ${item.name} ${badgeHTML}
-                            </h3>
-                            <span class="font-bold text-terracotta-600 text-base sm:text-lg shrink-0">${item.price.toLocaleString()} ကျပ်</span>
-                        </div>
-                        <p class="text-xs sm:text-sm text-charcoal-800/75 mt-2 leading-relaxed">${item.desc}</p>
-                    </div>
-                    <div class="mt-4 pt-3 border-t border-cream-100 flex justify-between items-center">
-                        <span class="text-xs text-charcoal-800/60"><i class="fa-solid fa-bowl-food mr-1 text-warmgold-500"></i> ထမင်းဖြူ + အရံဟင်းစုံ တွဲဖက်နိုင်</span>
-                        <button onclick="addToCart(${item.id})" class="px-3.5 py-1.5 rounded-lg bg-terracotta-50 hover:bg-terracotta-600 text-terracotta-700 hover:text-white text-xs font-semibold transition flex items-center">
-                            <i class="fa-solid fa-plus mr-1.5"></i> စာရင်းထဲထည့်ရန်
-                        </button>
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
+        function formatKyat(num) {
+            return Number(num || 0).toLocaleString('en-US') + ' ကျပ်';
         }
 
-        // Filter Menu Buttons
+        function renderMenu(category = 'all') {
+            const grid = document.getElementById('menu-grid');
+            const filtered = category === 'all' ? menuItems : menuItems.filter(item => item.category === category);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-2xl p-5 border border-cream-200 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-3">
+                            <div>
+                                <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-terracotta-50 text-terracotta-700 border border-terracotta-100 mb-1.5">
+                                    ${item.tag}
+                                </span>
+                                <h3 class="font-bold text-lg text-charcoal-900">${item.name}</h3>
+                            </div>
+                            <span class="font-bold text-terracotta-600 text-base shrink-0">${formatKyat(item.price)}</span>
+                        </div>
+                        <p class="text-sm text-charcoal-800/75 mt-2">${item.desc}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-cream-100 flex justify-between items-center">
+                        <span class="text-xs text-charcoal-800/60">ဟင်းရည်သောက် ပါဝင်သည်</span>
+                        <button onclick="addToCart(${item.id})" class="px-4 py-2 rounded-xl bg-terracotta-600 hover:bg-terracotta-700 text-white text-xs sm:text-sm font-semibold transition shadow-xs">
+                            + စာရင်းထဲထည့်ရန်
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
         function filterMenu(category) {
             document.querySelectorAll('.menu-filter-btn').forEach(btn => {
-                if (btn.dataset.cat === category) {
-                    btn.className = 'menu-filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-terracotta-600 text-white shadow-sm transition';
-                } else {
-                    btn.className = 'menu-filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-white text-charcoal-800 hover:bg-terracotta-50 border border-cream-200 transition';
-                }
+                const isActive = btn.dataset.cat === category;
+                btn.className = isActive
+                    ? 'menu-filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-terracotta-600 text-white shadow-sm transition'
+                    : 'menu-filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-white text-charcoal-800 hover:bg-terracotta-50 border border-cream-200 transition';
             });
             renderMenu(category);
         }
 
-        // Gallery Filter Tabs
-        function filterGallery(type) {
-            document.querySelectorAll('.gal-tab').forEach(tab => {
-                tab.className = 'gal-tab px-5 py-2 rounded-full text-sm font-medium bg-cream-200 text-charcoal-800 hover:bg-cream-200/80 transition';
-            });
-            const activeTab = document.getElementById(`gal-tab-${type}`);
-            activeTab.className = 'gal-tab px-5 py-2 rounded-full text-sm font-semibold bg-charcoal-900 text-white transition';
-
-            document.querySelectorAll('.gallery-item').forEach(item => {
-                if (type === 'all') {
-                    item.classList.remove('hidden');
-                } else if (type === 'video') {
-                    item.classList.toggle('hidden', !item.classList.contains('video-item'));
-                } else if (type === 'photo') {
-                    item.classList.toggle('hidden', !item.classList.contains('photo-item'));
-                }
-            });
-        }
-
-        // Handle User Photo & Video Upload Demo
-        function handleMediaUpload(event, type) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const objectUrl = URL.createObjectURL(file);
-            const galleryGrid = document.getElementById('gallery-grid');
-            const feedback = document.getElementById('upload-feedback');
-            const feedbackText = document.getElementById('upload-feedback-text');
-
-            const newCard = document.createElement('div');
-            
-            if (type === 'photo') {
-                newCard.className = 'gallery-item photo-item bg-white rounded-2xl overflow-hidden border-2 border-warmgold-400 shadow-md card-hover flex flex-col';
-                newCard.innerHTML = `
-                    <div class="relative aspect-video bg-cream-100 overflow-hidden">
-                        <img src="${objectUrl}" alt="${file.name}" class="w-full h-full object-cover">
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-warmgold-500 text-charcoal-900 text-xs font-bold shadow-xs">
-                            <i class="fa-solid fa-sparkles mr-1"></i> အသစ်တင်ထားသော ဓာတ်ပုံ
-                        </span>
-                    </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-charcoal-900 text-base truncate">${file.name}</h3>
-                        <p class="text-xs text-charcoal-800/70 mt-1">သင်ယခုလေးတင် စမ်းသပ်ထည့်သွင်းထားသော ဆိုင်ဓာတ်ပုံဖြစ်ပါသည်။</p>
-                    </div>
-                `;
-                feedbackText.textContent = `ဓာတ်ပုံ "${file.name}" ကို အောက်ဖော်ပြပါ Gallery ထဲသို့ ထည့်သွင်းပြီးပါပြီ။`;
-            } else if (type === 'video') {
-                newCard.className = 'gallery-item video-item bg-white rounded-2xl overflow-hidden border-2 border-warmgold-400 shadow-md card-hover flex flex-col';
-                newCard.innerHTML = `
-                    <div class="relative aspect-video bg-black overflow-hidden">
-                        <video src="${objectUrl}" controls class="w-full h-full object-cover"></video>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-warmgold-500 text-charcoal-900 text-xs font-bold pointer-events-none">
-                            <i class="fa-solid fa-video mr-1"></i> အသစ်တင်ထားသော ဗီဒီယို
-                        </span>
-                    </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-charcoal-900 text-base truncate">${file.name}</h3>
-                        <p class="text-xs text-charcoal-800/70 mt-1">Play နှိပ်ပြီး သင့်ဗီဒီယိုလေး Website ပေါ်မှာ ဘယ်လိုပေါ်လဲ တိုက်ရိုက်ကြည့်နိုင်ပါပြီ။</p>
-                    </div>
-                `;
-                feedbackText.textContent = `ဗီဒီယို "${file.name}" ကို အောက်ဖော်ပြပါ Gallery ထဲသို့ ထည့်သွင်းပြီးပါပြီ။ Play နှိပ်ကြည့်နိုင်ပါသည်။`;
-            }
-
-            // Prepend to gallery grid so user sees it immediately
-            galleryGrid.insertBefore(newCard, galleryGrid.firstChild);
-            feedback.classList.remove('hidden');
-            filterGallery('all');
-
-            // Smooth scroll slightly to show uploaded item
-            document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-
-        // Video Preview Modal for Sample Videos
-        function openVideoModal(title, sampleKey) {
-            const modal = document.getElementById('video-modal');
-            const titleEl = document.getElementById('video-modal-title');
-            const bodyEl = document.getElementById('video-modal-body');
-
-            titleEl.textContent = title;
-            
-            // Interactive visual simulation for sample videos (no external broken video URLs)
-            const imgSrc = sampleKey === 'sample1' 
-                ? 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80'
-                : 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=80';
-
-            const captionText = sampleKey === 'sample1'
-                ? 'မနက် ၆:၀၀ နာရီ - လတ်ဆတ်သော အသားငါးများဖြင့် မီးဖိုချောင် စတင်လည်ပတ်နေပုံ နမူနာပြကွက်'
-                : 'နေ့စဉ် ငပိရည်ကျိုမွှေးမွှေးနှင့် ရာသီပေါ် တို့စရာအစုံ ပြင်ဆင်ထားပုံ နမူနာပြကွက်';
-
-            bodyEl.innerHTML = `
-                <div class="relative w-full h-full overflow-hidden flex items-center justify-center">
-                    <img src="${imgSrc}" class="w-full h-full object-cover animate-pulse opacity-80" alt="Video Preview">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
-                        <div class="flex items-center space-x-2 text-warmgold-400 text-xs font-bold mb-2">
-                            <span class="w-2.5 h-2.5 rounded-full bg-red-500 animate-ping"></span>
-                            <span>နမူနာ ဗီဒီယို ပြကွက် (Sample Video Preview)</span>
-                        </div>
-                        <p class="text-sm sm:text-base font-medium mb-3">${captionText}</p>
-                        <div class="w-full bg-white/20 h-1.5 rounded-full overflow-hidden">
-                            <div class="bg-terracotta-500 h-full w-2/3 rounded-full"></div>
-                        </div>
-                        <p class="text-xs text-cream-200/75 mt-3">
-                            * အပေါ်မှ "ဗီဒီယို စမ်းတင်မည်" ခလုတ်ကို နှိပ်ပြီး ကိုယ်ပိုင် MP4 ဗီဒီယိုဖိုင် ထည့်သွင်းပါက တကယ့်ဗီဒီယိုအတိုင်း အသံနှင့်တကွ ဖွင့်ကြည့်နိုင်ပါသည်။
-                        </p>
-                    </div>
-                </div>
-            `;
-
-            modal.classList.remove('hidden');
-        }
-
-        function closeVideoModal() {
-            const modal = document.getElementById('video-modal');
-            modal.classList.add('hidden');
-            document.getElementById('video-modal-body').innerHTML = '';
-        }
-
-        // Cart / Order List Functions
         function addToCart(id) {
-            const item = menuData.find(m => m.id === id);
+            const item = menuItems.find(m => m.id === id);
             if (!item) return;
 
             const existing = cart.find(c => c.id === id);
@@ -761,12 +556,11 @@
         }
 
         function changeQty(id, delta) {
-            const idx = cart.findIndex(c => c.id === id);
-            if (idx === -1) return;
-
-            cart[idx].qty += delta;
-            if (cart[idx].qty <= 0) {
-                cart.splice(idx, 1);
+            const target = cart.find(c => c.id === id);
+            if (!target) return;
+            target.qty += delta;
+            if (target.qty <= 0) {
+                cart = cart.filter(c => c.id !== id);
             }
             updateCartUI();
         }
@@ -776,27 +570,27 @@
             const container = document.getElementById('cart-items-container');
             const totalEl = document.getElementById('cart-total');
 
-            const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
             const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
 
-            badge.textContent = totalCount;
-            totalEl.textContent = `${totalPrice.toLocaleString()} ကျပ်`;
+            badge.textContent = totalQty;
+            totalEl.textContent = formatKyat(totalPrice);
 
             if (cart.length === 0) {
-                container.innerHTML = `<p class="text-center text-charcoal-800/60 text-sm py-10">ဟင်းလျာများ မရွေးချယ်ရသေးပါ။ မီနူးထဲမှ နှစ်သက်ရာ ဟင်းလျာများကို ထည့်သွင်းနိုင်ပါသည်။</p>`;
+                container.innerHTML = '<p class="text-center text-charcoal-800/60 text-sm py-10">ဟင်းလျာများ မရွေးချယ်ရသေးပါ။ မီနူးထဲမှ နှစ်သက်ရာ ဟင်းလျာများကို ထည့်သွင်းနိုင်ပါသည်။</p>';
                 return;
             }
 
             container.innerHTML = cart.map(item => `
-                <div class="flex justify-between items-center bg-cream-50 p-3.5 rounded-xl border border-cream-200">
-                    <div>
+                <div class="flex justify-between items-center bg-cream-50 border border-cream-200 rounded-xl p-3.5">
+                    <div class="pr-2">
                         <h4 class="font-bold text-sm text-charcoal-900">${item.name}</h4>
-                        <span class="text-xs text-terracotta-600 font-semibold">${(item.price * item.qty).toLocaleString()} ကျပ်</span>
+                        <p class="text-xs text-terracotta-600 font-semibold mt-0.5">${formatKyat(item.price * item.qty)}</p>
                     </div>
-                    <div class="flex items-center space-x-2">
-                        <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-white border border-cream-200 text-charcoal-800 hover:bg-terracotta-50 font-bold">-</button>
+                    <div class="flex items-center space-x-2 shrink-0">
+                        <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-cream-200 hover:bg-terracotta-100 text-charcoal-900 font-bold text-sm">-</button>
                         <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
-                        <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-white border border-cream-200 text-charcoal-800 hover:bg-terracotta-50 font-bold">+</button>
+                        <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-cream-200 hover:bg-terracotta-100 text-charcoal-900 font-bold text-sm">+</button>
                     </div>
                 </div>
             `).join('');
@@ -807,33 +601,132 @@
             drawer.classList.toggle('hidden');
         }
 
-        function copyOrderSummary() {
-            if (cart.length === 0) return;
+        function buildOrderMessage() {
+            const name = document.getElementById('customer-name')?.value.trim() || '-';
+            const phone = document.getElementById('customer-phone')?.value.trim() || '-';
+            const address = document.getElementById('customer-address')?.value.trim() || '-';
 
-            let text = "မင်္ဂလာပါ လက်ရာမွန် မြန်မာထမင်းဆိုင်မှ အောက်ပါဟင်းလျာများ မှာယူလိုပါသည်-\n\n";
-            cart.forEach((item, index) => {
-                text += `${index + 1}. ${item.name} (${item.qty} ပွဲ) - ${(item.price * item.qty).toLocaleString()} ကျပ်\n`;
-            });
-            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-            text += `\nစုစုပေါင်း: ${totalPrice.toLocaleString()} ကျပ်`;
+            const lines = ['【လက်ရာမွန် မြန်မာထမင်းဆိုင် - အော်ဒါစာရင်း】', ''];
 
-            // Safe clipboard copy using textarea fallback
-            const tempInput = document.createElement('textarea');
-            tempInput.value = text;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand('copy');
-            document.body.removeChild(tempInput);
+            if (cart.length > 0) {
+                cart.forEach((item, index) => {
+                    lines.push(`${index + 1}. ${item.name} x ${item.qty} (${formatKyat(item.price * item.qty)})`);
+                });
+                const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+                lines.push('', `စုစုပေါင်း ကျသင့်ငွေ: ${formatKyat(totalPrice)}`);
+            } else {
+                lines.push('(ဟင်းလျာ မရွေးချယ်ရသေးပါ)');
+            }
 
-            const toast = document.getElementById('copy-toast');
-            toast.classList.remove('hidden');
-            setTimeout(() => toast.classList.add('hidden'), 4000);
+            lines.push(
+                '',
+                '--- မှာယူသူ အချက်အလက် ---',
+                `အမည်: ${name}`,
+                `ဖုန်းနံပါတ်: ${phone}`,
+                `လိပ်စာ: ${address}`
+            );
+
+            return lines.join('\n');
         }
 
-        // Initialize on load
-        window.addEventListener('DOMContentLoaded', () => {
-            renderMenu('all');
+        function copyOrderSummary(silentIfEmpty = false) {
+            if (silentIfEmpty && cart.length === 0) return;
+
+            const text = buildOrderMessage();
+            const toast = document.getElementById('copy-toast');
+
+            const showSuccess = () => {
+                if (toast) {
+                    toast.classList.remove('hidden');
+                    setTimeout(() => toast.classList.add('hidden'), 4000);
+                }
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(showSuccess).catch(() => fallbackCopy(text, showSuccess));
+            } else {
+                fallbackCopy(text, showSuccess);
+            }
+        }
+
+        function fallbackCopy(text, onSuccess) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                if (onSuccess) onSuccess();
+            } catch (e) {
+                console.error('Copy failed', e);
+            }
+            document.body.removeChild(textarea);
+        }
+
+        function filterGallery(type) {
+            document.querySelectorAll('.gal-tab').forEach(tab => {
+                tab.className = 'gal-tab px-5 py-2 rounded-full text-sm font-medium bg-cream-200 text-charcoal-800 hover:bg-cream-200/80 transition';
+            });
+            const activeTab = document.getElementById('gal-tab-' + type);
+            if (activeTab) {
+                activeTab.className = 'gal-tab px-5 py-2 rounded-full text-sm font-semibold bg-charcoal-900 text-white transition';
+            }
+
+            document.querySelectorAll('.gallery-item').forEach(el => {
+                if (type === 'all') {
+                    el.classList.remove('hidden');
+                } else if (type === 'video') {
+                    el.classList.toggle('hidden', !el.classList.contains('video-item'));
+                } else if (type === 'photo') {
+                    el.classList.toggle('hidden', !el.classList.contains('photo-item'));
+                }
+            });
+        }
+
+        function openVideoModal(title, sampleKey) {
+            const modal = document.getElementById('video-modal');
+            const titleEl = document.getElementById('video-modal-title');
+            const bodyEl = document.getElementById('video-modal-body');
+
+            titleEl.textContent = title;
+            const imgSrc = sampleKey === 'sample2'
+                ? 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80'
+                : 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80';
+
+            bodyEl.innerHTML = `
+                <div class="text-center p-6 text-cream-100 max-w-lg">
+                    <img src="${imgSrc}" alt="${title}" class="w-full max-h-64 object-cover rounded-xl mb-4 opacity-90">
+                    <p class="text-sm text-cream-200 mb-3">${title} — ဗီဒီယိုအပြည့်အစုံကို TikTok စာမျက်နှာတွင်လည်း ကြည့်ရှုနိုင်ပါသည်။</p>
+                    <a href="https://www.tiktok.com/@suhtet12?_r=1&_t=ZS-9CGccUTz2pB" target="_blank" rel="noopener"
+                       class="inline-flex items-center px-4 py-2 rounded-xl bg-terracotta-600 hover:bg-terracotta-500 text-white text-xs sm:text-sm font-semibold transition">
+                        <i class="fa-brands fa-tiktok mr-2"></i> TikTok တွင် ကြည့်ရန်
+                    </a>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const bodyEl = document.getElementById('video-modal-body');
+            modal.classList.add('hidden');
+            bodyEl.innerHTML = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeVideoModal();
+                const drawer = document.getElementById('order-drawer');
+                if (drawer && !drawer.classList.contains('hidden')) {
+                    drawer.classList.add('hidden');
+                }
+            }
         });
+
+        renderMenu('all');
+        updateCartUI();
     </script>
 </body>
 </html>
