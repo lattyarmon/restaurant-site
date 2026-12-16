@@ -154,7 +154,7 @@
             <span class="text-terracotta-600 font-semibold text-sm tracking-wide">ဆိုင်အတွင်းပိုင်းနှင့် ဟင်းလျာပြကွက်</span>
             <h2 class="font-display text-2xl sm:text-3xl font-bold text-charcoal-900 mt-1">ဓာတ်ပုံနှင့် ဗီဒီယို မှတ်တမ်းများ</h2>
             <p class="text-charcoal-800/75 text-sm sm:text-base mt-2">
-                နေ့စဉ် လတ်လတ်ဆတ်ဆတ် ချက်ပြုတ်ထားတဲ့ ဟင်းလျာပုံရိပ်များနဲ့ ဆိုင်ရဲ့ သန့်ရှင်းသပ်ရပ်မှုကို ဗီဒီယိုတိုလေးများဖြင့် ကြည့်ရှုနိုင်ပါတယ်။
+                နေ့စဉ် လတ်လတ်ဆတ်ဆတ် ချက်ပြုတ်ထားတဲ့ ဟင်းလျာပုံရိပ်များနဲ့ Tiktok တွင်လည်း ကြည့်ရှုနိုင်ပါတယ်။
             </p>
         </div>
 
@@ -173,7 +173,7 @@
         <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- Video Showcase Card 1 -->
             <div class="gallery-item video-item bg-white rounded-2xl overflow-hidden border border-cream-200 shadow-sm card-hover flex flex-col">
-                <div class="relative aspect-video bg-charcoal-900 group cursor-pointer overflow-hidden" onclick="openVideoModal('မနက်ခင်း ဟင်းအိုးကြီးများ ပြင်ဆင်ချက်ပြုတ်နေပုံ', 'sample1')">
+                <div class="relative aspect-video bg-charcoal-900 group cursor-pointer overflow-hidden" onclick="openVideoModal('သန့်ရှင်းလတ်ဆတ်သောဟင်းများ', 'promovideo.mp4')">
                     <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" 
                          onerror="this.src='https://placehold.co/800x450/2c2520/f5b82e?text=Morning+Kitchen+Video'" 
                          alt="ဟင်းချက်ပြုတ်ပုံ ဗီဒီယို" 
@@ -686,28 +686,36 @@
             });
         }
 
-        function openVideoModal(title, sampleKey) {
-            const modal = document.getElementById('video-modal');
-            const titleEl = document.getElementById('video-modal-title');
-            const bodyEl = document.getElementById('video-modal-body');
+        function openVideoModal(title, videoSource) {
+    const modal = document.getElementById('video-modal');
+    const titleEl = document.getElementById('video-modal-title');
+    const bodyEl = document.getElementById('video-modal-body');
 
-            titleEl.textContent = title;
-            const imgSrc = sampleKey === 'sample2'
-                ? 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80'
-                : 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80';
+    titleEl.textContent = title;
 
-            bodyEl.innerHTML = `
-                <div class="text-center p-6 text-cream-100 max-w-lg">
-                    <img src="${imgSrc}" alt="${title}" class="w-full max-h-64 object-cover rounded-xl mb-4 opacity-90">
-                    <p class="text-sm text-cream-200 mb-3">${title} — ဗီဒီယိုအပြည့်အစုံကို TikTok စာမျက်နှာတွင်လည်း ကြည့်ရှုနိုင်ပါသည်။</p>
-                    <a href="https://www.tiktok.com/@suhtet12?_r=1&_t=ZS-9CGccUTz2pB" target="_blank" rel="noopener"
-                       class="inline-flex items-center px-4 py-2 rounded-xl bg-terracotta-600 hover:bg-terracotta-500 text-white text-xs sm:text-sm font-semibold transition">
-                        <i class="fa-brands fa-tiktok mr-2"></i> TikTok တွင် ကြည့်ရန်
-                    </a>
-                </div>
-            `;
-            modal.classList.remove('hidden');
-        }
+    if (videoSource.endsWith('.mp4') || videoSource.endsWith('.webm') || videoSource.startsWith('videos/')) {
+        bodyEl.innerHTML = `
+            <video src="${videoSource}" controls autoplay playsinline class="w-full h-full object-contain bg-black"></video>
+        `;
+    } else {
+        const imgSrc = videoSource === 'sample2'
+            ? 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80'
+            : 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80';
+
+        bodyEl.innerHTML = `
+            <div class="text-center p-6 text-cream-100 max-w-lg">
+                <img src="${imgSrc}" alt="${title}" class="w-full max-h-64 object-cover rounded-xl mb-4 opacity-90">
+                <p class="text-sm text-cream-200 mb-3">${title} — ဗီဒီယိုအပြည့်အစုံကို TikTok စာမျက်နှာတွင်လည်း ကြည့်ရှုနိုင်ပါသည်။</p>
+                <a href="https://www.tiktok.com/@suhtet12?_r=1&_t=ZS-9CGccUTz2pB" target="_blank" rel="noopener"
+                   class="inline-flex items-center px-4 py-2 rounded-xl bg-terracotta-600 hover:bg-terracotta-500 text-white text-xs sm:text-sm font-semibold transition">
+                    <i class="fa-brands fa-tiktok mr-2"></i> TikTok တွင် ကြည့်ရန်
+                </a>
+            </div>
+        `;
+    }
+
+    modal.classList.remove('hidden');
+}
 
         function closeVideoModal() {
             const modal = document.getElementById('video-modal');
