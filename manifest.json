@@ -1,0 +1,21 @@
+{
+  "name": "လက်ရာမွန် မြန်မာထမင်းဆိုင်",
+  "short_name": "လက်ရာမွန်",
+  "description": "အိမ်ချက်လက်ရာ စစ်စစ်နဲ့ လက်ရာမွန် မြန်မာထမင်းဆိုင် ဟင်းလျာများနှင့် အော်ဒါမှာယူရန်",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#c84b28",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/c84b28/ffffff?text=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://placehold.co/512x512/c84b28/ffffff?text=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
